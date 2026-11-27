@@ -1,0 +1,53 @@
+{
+  "name": "n8n-nodes-autodm",
+  "version": "1.0.0",
+  "description": "AutoDM nodes for n8n: trigger on new leads, contacts, tags, comments, DMs, sends and link clicks; send DMs and update contacts.",
+  "keywords": [
+    "n8n-community-node-package",
+    "autodm",
+    "instagram",
+    "telegram",
+    "dm automation"
+  ],
+  "license": "MIT",
+  "homepage": "https://docs.autodm.live/webhooks",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').cpSync('nodes/AutoDm/autodm.svg','dist/nodes/AutoDm/autodm.svg')\"",
+    "typecheck": "tsc --noEmit",
+    "lint": "n8n-node lint"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/AutoDmApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/AutoDm/AutoDm.node.js",
+      "dist/nodes/AutoDm/AutoDmTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "2.47.0",
+    "typescript": "5.6.3",
+    "@n8n/node-cli": ">=0.23.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "author": {
+    "name": "AutoDM",
+    "email": "support@autodm.live",
+    "url": "https://autodm.live"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Autodm-live/n8n-nodes-autodm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Autodm-live/n8n-nodes-autodm/issues"
+  }
+}
