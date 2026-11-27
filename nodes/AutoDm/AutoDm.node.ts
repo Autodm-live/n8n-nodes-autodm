@@ -91,7 +91,8 @@ export class AutoDm implements INodeType {
         displayOptions: { show: { resource: ['contact'], operation: ['find'] } },
         options: [
           { displayName: 'Email', name: 'email', type: 'string',
-																																																	placeholder: 'name@email.com', default: '' },
+            placeholder: 'name@email.com',
+            default: '' },
           { displayName: 'Username', name: 'username', type: 'string', default: '' },
           { displayName: 'Platform User ID', name: 'recipientId', type: 'string', default: '' },
           {
