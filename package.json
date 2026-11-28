@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-autodm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AutoDM nodes for n8n: trigger on new leads, contacts, tags, comments, DMs, sends and link clicks; send DMs and update contacts.",
   "keywords": [
     "n8n-community-node-package",
