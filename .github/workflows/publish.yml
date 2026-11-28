@@ -21,12 +21,12 @@ jobs:
         with:
           node-version: 22
           registry-url: https://registry.npmjs.org
-      # Trusted Publishing needs npm 11.5.1 or newer; Node 22 ships an older npm
-      - run: npm install -g npm@latest
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run build
       - name: Tag must match package.json version
         run: test "v$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME}"
+      # Trusted Publishing needs npm 11.5.1 or newer; Node 22 ships an older npm. Upgraded last so npm ci uses the bundled one.
+      - run: npm install -g npm@11
       - run: npm publish --provenance --access public
