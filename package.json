@@ -31,7 +31,7 @@
     ]
   },
   "devDependencies": {
-    "n8n-workflow": "2.47.0",
+    "n8n-workflow": "3.5.0",
     "typescript": "5.6.3",
     "@n8n/node-cli": ">=0.23.0"
   },
